@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "witherorbital",
+  "version": "${version}",
+  "name": "Wither Orbital",
+  "description": "/witherorbital - lag-friendly wither skull orbital strike (flat disc or ring).",
+  "authors": ["you"],
+  "environment": "server",
+  "entrypoints": { "main": ["dev.orbital.WitherOrbitalMod"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
